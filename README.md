@@ -40,6 +40,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [JSONLint](https://jsonlint.com/) - Validates and reformats JSON, no signup required.
 - [Can I Use](https://caniuse.com/) - Browser support tables for HTML5, CSS3, and other web technologies, no signup required.
 - [TryDevSnip](https://trydevsnip.com/) - JSON formatter, cron helper, timestamps, JWT, and hash tools that run in the browser with no signup; processing stays client-side.
+- [Agent Valley Webhook Tester](https://agentvalley.dev/webhook-tester) - Gives you a webhook URL and shows incoming requests live, no signup; requests are stored on the server and readable only with your key.
 
 ## Design
 
